@@ -1,0 +1,66 @@
+{
+  "ticketData": {
+    "1439252560828432404": {
+      "ownerId": "690687490805465119",
+      "category": {
+        "id": "1439238111476453497",
+        "name": "Technical Support",
+        "description": "التواصل مع الدعم الفني",
+        "emoji": "<:support:1439240743204950106>",
+        "adminRoleId": "1439238837493829652"
+      },
+      "createdAt": "2025-11-15T13:55:36.130Z",
+      "ticketId": "0001"
+    },
+    "1439263978332225537": {
+      "ownerId": "690687490805465119",
+      "category": {
+        "id": "1439238111476453497",
+        "name": "Technical Support",
+        "description": "التواصل مع الدعم الفني",
+        "emoji": "<:support:1439240743204950106>",
+        "adminRoleId": "1439238837493829652"
+      },
+      "createdAt": "2025-11-15T14:40:58.111Z",
+      "ticketId": "0003"
+    },
+    "1439276449893978315": {
+      "ownerId": "1251290637790347307",
+      "category": {
+        "id": "1439238111476453497",
+        "name": "Technical Support",
+        "description": "التواصل مع الدعم الفني",
+        "emoji": "<:support:1439240743204950106>",
+        "adminRoleId": "1439238837493829652"
+      },
+      "createdAt": "2025-11-15T15:30:31.545Z",
+      "ticketId": "0012"
+    },
+    "1439303987806339294": {
+      "ownerId": "1367103261408235520",
+      "category": {
+        "id": "1439238404150657046",
+        "name": "Purchase a Product",
+        "description": "تذكرة شراء منتج",
+        "emoji": "<:belling:1439240658463228005>",
+        "adminRoleId": "1439238854665044040"
+      },
+      "createdAt": "2025-11-15T17:19:56.947Z",
+      "ticketId": "0013"
+    },
+    "1439531494006849556": {
+      "ownerId": "1222227673170837645",
+      "category": {
+        "id": "1439527515105529916",
+        "name": "Partner",
+        "description": "تذكرة طلب بارتنر",
+        "emoji": "<:part:1439529217854410752>",
+        "adminRoleId": "1439530887849971743"
+      },
+      "createdAt": "2025-11-16T08:23:58.230Z",
+      "ticketId": "0014",
+      "isClosed": false
+    }
+  },
+  "ticketCounter": 14
+}
